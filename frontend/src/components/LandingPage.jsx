@@ -4,6 +4,7 @@ import HeroSection from './HeroSection';
 import ChallengeSection from './ChallengeSection';
 import GetStartedSection from './GetStartedSection';
 import Footer from './Footer';
+import { Toaster } from './ui/toaster';
 
 const LandingPage = () => {
   return (
@@ -15,6 +16,7 @@ const LandingPage = () => {
         <GetStartedSection />
       </main>
       <Footer />
+      <Toaster />
     </div>
   );
 };
